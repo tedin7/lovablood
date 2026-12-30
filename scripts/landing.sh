@@ -3,7 +3,7 @@
 # The page is an app like any other, so it is put together from the starter's parts.
 set -eu
 cd "$(dirname "$0")/.."
-VERSION=0.0.25
+VERSION=0.0.28
 BLOOD=${BLOOD:-"$HOME/.blood/toolchains/v$VERSION/blood"}
 [ -x "$BLOOD" ] || { echo "Blood $VERSION is missing. Run scripts/install-blood.sh first." >&2; exit 1; }
 export BLOOD_TOOLCHAIN=local

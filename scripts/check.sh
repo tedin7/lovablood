@@ -2,7 +2,7 @@
 # Everything a change must pass. The tests in tests/ need Node 22 and Playwright.
 set -eu
 cd "$(dirname "$0")/.."
-BLOOD=${BLOOD:-"$HOME/.blood/toolchains/v0.0.25/blood"}
+BLOOD=${BLOOD:-"$HOME/.blood/toolchains/v0.0.28/blood"}
 export BLOOD_TOOLCHAIN=local
 scripts/build.sh
 scripts/landing.sh

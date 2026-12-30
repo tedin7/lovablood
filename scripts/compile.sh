@@ -6,7 +6,7 @@ set -eu
 # Blood refuses a cache that others can write to.
 umask 022
 cd "$(dirname "$0")/.."
-VERSION=0.0.25
+VERSION=0.0.28
 BLOOD=${BLOOD:-"$HOME/.blood/toolchains/v$VERSION/blood"}
 [ -x "$BLOOD" ] || { echo "Blood $VERSION is missing. Run scripts/install-blood.sh first." >&2; exit 1; }
 export BLOOD_TOOLCHAIN=local
